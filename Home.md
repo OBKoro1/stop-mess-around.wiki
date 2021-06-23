@@ -1,5 +1,5 @@
-# stop-mess-around(停止下意识摸鱼)
-> chrome插件:上班/学习期间下意识的打开摸鱼网站, 自动检测摸鱼网站, 提示激励信息后, 关闭摸鱼网站，滚去学习，滚去做对未来有益的事情！
+# stop-mess-around
+> chrome插件**通过强制的手段禁止大家浪费时间摸鱼**，在上班/学习期间下意识的打开摸鱼网站, 自动检测摸鱼网站, 提示激励信息后, 关闭摸鱼网站。
 
 ### 插件解决的问题: 停止下意识的摸鱼
 
@@ -79,6 +79,11 @@
 这是一个用于Git自动commit的VSCode插件，它可以用来补充之前忘记提交commit，帮助你把首页的绿色格子填满。
 
 ![](https://github.com/OBKoro1/autoCommit/raw/master/images/autoCommit.gif?raw=true)
+
+
+### License
+
+[MIT](http://opensource.org/licenses/MIT)
 
 
 ### 联系我
