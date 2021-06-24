@@ -29,19 +29,19 @@
 
 1. 添加摸鱼网站以及匹配摸鱼网站弹窗提示、关闭网页
 
-![](https://github.com/OBKoro1/stop-mess-around/blob/dev/static/start.gif?raw=true)
+![](https://github.com/OBKoro1/stop-mess-around/blob/master/static/start.gif?raw=true)
 
 2. 一键开启/关闭以及批量添加摸鱼网站
 
-![](https://github.com/OBKoro1/stop-mess-around/blob/dev/static/addCheckout.gif?raw=true)
+![](https://github.com/OBKoro1/stop-mess-around/blob/master/static/addCheckout.gif?raw=true)
 
 3. 匹配摸鱼网站后出现的提示信息 - 随机语录
 
-![](https://github.com/OBKoro1/stop-mess-around/blob/dev/static/mottoSetting.gif?raw=true)
+![](https://github.com/OBKoro1/stop-mess-around/blob/master/static/mottoSetting.gif?raw=true)
 
 4. 一些设置提示。
 
-![](https://github.com/OBKoro1/stop-mess-around/blob/dev/static/setting.gif?raw=true)
+![](https://github.com/OBKoro1/stop-mess-around/blob/master/static/setting.gif?raw=true)
 
 
 ### 插件文档
@@ -65,7 +65,7 @@
 
 ### 我的其他开源推荐
 
-#### koroFileHeader
+#### [koroFileHeader](https://github.com/OBKoro1/koro1FileHeader)
 
 1. 它是用于生成文件头部注释以及函数注释的，帮助我们养成良好的编码习惯，规范整个团队风格。
 2. 插件从18年5月维护至今, 2.7K+ Star，插件支持所有主流语言,功能强大，灵活方便，文档齐全，食用简单！
@@ -74,7 +74,7 @@
 
 ![函数注释](https://github.com/OBKoro1/koro1FileHeader/raw/master/images/function-params.gif?raw=true)
 
-#### AutoCommit
+#### [AutoCommit](https://github.com/OBKoro1/autoCommit)
 
 这是一个用于Git自动commit的VSCode插件，它可以用来补充之前忘记提交commit，帮助你把首页的绿色格子填满。
 
@@ -88,4 +88,4 @@
 
 ### 联系我
 
-[前端进阶积累](http://obkoro1.com/web_accumulate/)、[公众号](https://user-gold-cdn.xitu.io/2018/5/1/1631b6f52f7e7015?w=344&h=344&f=jpeg&s=8317)、[GitHub](https://github.com/OBKoro1)、[微信](https://raw.githubusercontent.com/OBKoro1/articleImg_src/master/weibo_img_move/005Y4rCogy1fsnslyz5pnj309j0cdgm6.jpg):OBkoro1、邮箱：obkoro1@foxmail.com
+[掘金](https://juejin.im/user/78820536236951)、[前端进阶积累](http://obkoro1.com/web_accumulate/)、[公众号](https://user-gold-cdn.xitu.io/2018/5/1/1631b6f52f7e7015?w=344&h=344&f=jpeg&s=8317)、[GitHub](https://github.com/OBKoro1)、[微信](https://raw.githubusercontent.com/OBKoro1/articleImg_src/master/weibo_img_move/005Y4rCogy1fsnslyz5pnj309j0cdgm6.jpg):OBkoro1、邮箱：obkoro1@foxmail.com
