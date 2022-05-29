@@ -64,6 +64,7 @@
 * [Chrome应用商店](https://chrome.google.com/webstore/detail/stop-mess-around/gbjbkekbbjbieijpebieifkmahlagncm/related?hl=zh-CN)，需要VPN翻墙。
 
 * [Edge应用商店](https://microsoftedge.microsoft.com/addons/detail/stopmessaround/mdiafefnlaaefmfgjbeejpppkdhghmaj)
+* [Firefox应用商店](https://addons.mozilla.org/zh-CN/firefox/addon/stop-mess-around1/)
 
 ### 插件文档
 
@@ -134,6 +135,8 @@ PS：我以前都是用`Octotree`文件树来查看代码的，现在感觉可�
 开源工作对我来说就是用爱发电，从18年开始在社区开源到现在，可以说基本没有收益。
 
 如果觉得这个效率工具还不错, 对你有所帮助，就赞助支持一下我的工作吧。
+
+请我喝杯水吧，十块八块不嫌多，三块五块不嫌少 ❤️
 
 <img src="https://raw.githubusercontent.com/OBKoro1/koro1FileHeader/dev/images/pay.jpg" alt="赞助" width="500px" style="display: block;"/>
 
