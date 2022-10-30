@@ -64,7 +64,8 @@
 * [Chrome应用商店](https://chrome.google.com/webstore/detail/stop-mess-around/gbjbkekbbjbieijpebieifkmahlagncm/related?hl=zh-CN)，需要VPN翻墙。
 
 * [Edge应用商店](https://microsoftedge.microsoft.com/addons/detail/stopmessaround/mdiafefnlaaefmfgjbeejpppkdhghmaj)
-* [Firefox应用商店](https://addons.mozilla.org/zh-CN/firefox/addon/stop-mess-around1/)
+
+* [Firefox应用商店](https://addons.mozilla.org/zh-CN/firefox/addon/stop-mess-around1/), Firefox浏览器插件系统支持没那么好，建议使用Chrome/Edge
 
 ### 插件文档
 
@@ -76,19 +77,27 @@
 
 ## 插件功能示例
 
+如果想快速使用，参见文档：[安装插件以及快速上手](https://github.com/OBKoro1/stop-mess-around/wiki/%E5%AE%89%E8%A3%85%E4%BB%A5%E5%8F%8A%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B#%E5%AE%89%E8%A3%85%E6%8F%92%E4%BB%B6)
+
 ### 演示Gif
 
-![](https://github.com/OBKoro1/stop-mess-around/blob/dev/static/example/run-introduction8M.gif?raw=true)
+![](https://github.com/OBKoro1/stop-mess-around/blob/dev/static/version/2.1.0/example_page.gif?raw=true)
 
 ### 匹配摸鱼网址
 
-打开网页后，插件会自动匹配自己配置的摸鱼网站。
+打开网页后，插件会自动匹配当前网页是否在配置的摸鱼网站中。
 
 成功匹配后，弹出提示信息，提示用户关闭摸鱼网站。
 
-如果觉得疲惫了，也可以选择休息一下。
+如果没有再倒计时内选择休息一下，插件将会自动关闭该网页。
 
-![](https://github.com/OBKoro1/stop-mess-around/blob/dev/static/feat/matchWebSite.jpg?raw=true)
+![](https://github.com/OBKoro1/stop-mess-around/blob/dev/static/version/2.1.0/feat_match_page.jpg?raw=true)
+
+### 插件管理面板
+
+点击下面插件图标，打开插件管理模板，对插件进行配置。
+
+![](https://github.com/OBKoro1/stop-mess-around/blob/dev/static/version/2.1.0/feat_setting_page.jpg?raw=true)
 
 ### 网站摸鱼检测关闭，摸鱼休息时间提醒
 
@@ -104,29 +113,27 @@
 
 每天会根据摸鱼耗时进行排序，会统计摸鱼休息时间的点击情况。
 
-如果提前关闭摸鱼，会返回剩余的摸鱼时间
+如果提前关闭摸鱼，会返回剩余的摸鱼时间。
 
 ![](https://github.com/OBKoro1/stop-mess-around/blob/dev/static/feat/touchFishTable.jpg?raw=true)
 
-### 插件管理面板
+### 分享你添加的摸鱼网站，集成到插件配置中
 
-点击插件图标，打开插件管理模板，对插件进行配置。
 
-![](https://github.com/OBKoro1/stop-mess-around/blob/dev/static/feat/setting-feat.jpg?raw=true)
+
+
 
 ### 在线VSCode快速查看仓库代码
 
-现在查看Github仓库代码，可以直接把`github.com/仓库地址`改成`github.dev/仓库地址`(官方)和`github1s.com/地址`，这两种形式来使用在线版的VSCode来查看。
+插件提供了在线快速查看仓库代码这个比较实用的小功能，支持`github1s`和`github.dev`两种形式。
 
 * 在[github1s](https://chrome.google.com/webstore/detail/open-in-vs-code-github1sc/neloiopjjeflfnecdlajhopdlojlkhll?hl=zh-CN)这个插件看到这个小功能，因为确实蛮实用的，也不想再装插件了，想着把它也集成到本插件中
 
 * 插件直接把按钮显示在仓库名旁边，这样在`wiki`、`actions`、`issues`、`Pull Request`等页面也可以使用
 
-* 支持`github.dev`(默认)以及`github1s`，可以去（插件管理面板 => 设置）更改
+* 以前都是用`Octotree`文件树来查看代码的，现在感觉可以把这个插件删掉了 哈哈，还是直接用在线VSCode比较香
 
-PS：我以前都是用`Octotree`文件树来查看代码的，现在感觉可以把这个插件删掉了 哈哈，还是直接用在线VSCode比较香
-
-![](https://github.com/OBKoro1/stop-mess-around/blob/dev/static/feat/lookCode.jpg?raw=true)
+![](https://github.com/OBKoro1/stop-mess-around/blob/dev/static/docs/20221012-look-code.jpg?raw=true)
 
 ### 用爱发电，求赞助 😭
 
